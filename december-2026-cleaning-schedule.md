@@ -1,6 +1,6 @@
 # December 2026 Cleaning Schedule
 
-Cleaning assignments for December 2026 (Dec 8, 2026–Jan 7, 2027), from the Dec 8 OwnerRez sweep — all bookings verified on their booking detail pages. Last updated: 2026-12-09.
+Cleaning assignments for December 2026 (Dec 8, 2026–Jan 7, 2027), from the Dec 8 OwnerRez sweep — all bookings verified on their booking detail pages. Last updated: 2026-12-10.
 
 Checkout is 10am unless noted; check-in 4pm unless noted. OwnerRez is the source of truth for checkout dates.
 
@@ -27,7 +27,7 @@ Keep assignment changes in this file with the date, unit, cleaner, and confirmat
 | Wed, Dec 16 | 614 | — | Needs cleaner | | Shaun Golden checkout; Tatiana asked Dec 9 (draft prepared; sent unverified). |
 | Fri, Dec 18 | 712 | Araceli | Confirmed | | Nada Aridi checkout; confirmed by WhatsApp Dec 9, 4:37pm. |
 | Sat, Dec 19 | Gulf Shores 16 | Chrissy Bradley | Confirmed | Same-day | Tracy Conlin out 10am, Gina Solomon in 4pm. |
-| Sun, Dec 20 | 614 | — | Needs cleaner | | Wiley Beverly checkout; Briana asked Dec 9 (draft; Dec 20 vs Dec 29 still to confirm). |
+| Sun, Dec 20 | 614 | — | Needs cleaner | | Wiley Beverly checkout; Briana asked Dec 9 (draft; sent unverified). |
 | Mon, Dec 21 | 225 North Ave A | Sharrise (Ja-Von Scarboro) | Confirmed | | Anneka Baldwin checkout; confirmed by text Dec 9. |
 | Tue, Dec 22 | 311 | Tatiana | Confirmed | Same-day | Alexis Delgado out 10am, Omoi Bryan in; confirmed Dec 6 ("22 de diciembre yes"). |
 | Sat, Dec 26 | 121 | Yadira Guevara | Confirmed | | Jeanee Redmond checkout; Turno #36342801, $80, Accepted. |
@@ -37,7 +37,7 @@ Keep assignment changes in this file with the date, unit, cleaner, and confirmat
 | Sun, Dec 27 | 714 | — | Needs cleaner | | Rachel Bryson checkout; Briana asked Dec 9 (draft; sent unverified). |
 | Sun, Dec 27 | 712 | Araceli | Confirmed | | Kurtz Brien checkout; confirmed by WhatsApp Dec 9, 4:37pm. |
 | Mon, Dec 28 | 722 | — | Needs cleaner | | Tina Burkholder checkout; Tatiana asked Dec 9 (WhatsApp), reply pending. |
-| Tue, Dec 29 | 225 North Ave A | — | Needs cleaner | | Jason Pecket checkout; Sharrise declined Dec 9; Briana is the natural ask. |
+| Tue, Dec 29 | 225 North Ave A | Mary Weeks | Confirmed | | Jason Pecket checkout; Sharrise declined Dec 9; Mary Weeks confirmed by text Dec 10, 11:26am. |
 | Wed, Dec 30 | Gulf Shores 16 | Chrissy Bradley | Confirmed | | Cody Sitz checkout. |
 | Sat, Jan 2 | 614 | Araceli | Confirmed | Same-day | LaPorshe Stewart out, Markus Möllers in; confirmed by WhatsApp Dec 9, 4:37pm. |
 | Sat, Jan 2 | 311 | — | Needs cleaner | | Tanner Robinson checkout; Briana asked Dec 9 (draft; sent unverified). |
@@ -58,7 +58,7 @@ Keep assignment changes in this file with the date, unit, cleaner, and confirmat
 
 ## Notes
 
-- 25 checkout cleans Dec 8–Jan 7: 16 confirmed, Dec 13 at 121 uncertain, 8 need a cleaner (Dec 16 614, Dec 20 614, Dec 26 311, Dec 27 714, Dec 28 722, Dec 29 225, Jan 2 311, Jan 7 614).
+- 25 checkout cleans Dec 8–Jan 7: 17 confirmed, Dec 13 at 121 uncertain, 7 need a cleaner (Dec 16 614, Dec 20 614, Dec 26 311, Dec 27 714, Dec 28 722, Jan 2 311, Jan 7 614).
 - If Stheffani Diaz's extension to Dec 21 processes, the Dec 13 clean at 121 is no longer needed and a Dec 21 checkout clean at 121 will need a cleaner.
 - OwnerRez list-view property column was misaligned Dec 8 — always verify the property on the booking detail page before assigning a clean.
 - 714 is blocked Dec 7–24 straight through; no guest cleans there.

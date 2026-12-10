@@ -20,3 +20,4 @@
 - 2026-12-09: December 2026 cleaning schedule added (december-2026-cleaning-schedule.md) — 25 checkout cleans Dec 8–Jan 7 from the Dec 8 OwnerRez sweep, verified on booking detail pages; 16 confirmed, Dec 13 at 121 uncertain, 8 need a cleaner.
 - 2026-12-09: Araceli confirmed Dec 18 at 712, Dec 27 at 712, Jan 2 at 614 (WhatsApp, 4:37pm). Dec 28 at 722 was asked of Tatiana instead, reply pending.
 - 2026-12-09: Sharrise confirmed Dec 21 and Dec 26 at 225, declined Dec 29 at 225 (text). Dec 29 still needs a cleaner.
+- 2026-12-10: Mary Weeks confirmed Dec 29 at 225 North Ave A (text, 11:26am) — was Needs cleaner; Sharrise declined Dec 29. Only Sharrise or Mary clean 225; Briana can't clean 225 (Marsha, Dec 10). 17 confirmed, 7 need a cleaner.
